@@ -69,7 +69,11 @@ async def run(spec_path,tests_path,run_dir,model,image,iterations,ask,validator=
             except (ValueError, SyntaxError, TypeError) as exc:
                 validation={'passed':False,'output':'Candidate rejected: '+str(exc)}
             if files:
-                for f,s in files.items(): (source/f).write_text(s); (source/f).chmod(0o644)
+                for filename, source_text in files.items():
+                    candidate_path = source / filename
+                    # Use the same UTF-8 bytes as the candidate checksum on every platform.
+                    candidate_path.write_bytes(source_text.encode('utf-8'))
+                    candidate_path.chmod(0o644)
                 print('  docker: running protected acceptance tests',flush=True); t=time.monotonic(); validation=await asyncio.to_thread(validator,source,protected,image,expected); metrics['validation_seconds']=round(time.monotonic()-t,3)
                 raw_review,metrics['reviewer_seconds']=await call('reviewer',{'specification':spec,'files':files,'acceptance_tests':test_bytes.decode(),'validation':validation}); (stage/'reviewer.txt').write_text(raw_review)
                 try: report=parse(raw_review)

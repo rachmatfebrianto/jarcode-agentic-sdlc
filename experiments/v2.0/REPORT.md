@@ -9,7 +9,7 @@ The Local Service Incident Tracker run produced two source files for nine requir
 | Review | 427.276 |
 | Total | 891.242 |
 
-The actual source contradicts the reviewer’s foreign-key claim. SQLite connections omit PRAGMA foreign_keys, event history orders only by timestamp, and the read/check/write transition has a potential concurrency risk. The preserved kit and recorded run leave these defects for the next milestone.
+See the [independent audit](AUDIT.md) for the foreign-key, event-ordering, and concurrency findings.
 
 The blog reports Alder Lake with 32 GB RAM and CPU-only inference for the live run. Coffee Lake with 32 GB RAM and 8 GB VRAM was used for standalone benchmarks. This run did not measure CPU token throughput or establish full 128K context use or live repair.
 
