@@ -1,0 +1,10 @@
+{
+  "status": "AWAITING_HUMAN_APPROVAL",
+  "source_sha256": {
+    "app.py": "a5a059082255cbda731421989b34016ae7a0e600c8ad8ea936241ab99e3df236",
+    "incident_store.py": "4d7947aa83ed431c284d392832051487c90760cccdaf24eefcd35339eb43845d"
+  },
+  "requirements_sha256": "17550ace83314f980220050441ef2d92155d05b89db3ab81450640222e876406",
+  "tests_sha256": "9fa14e4e89e285961a94f76925eeef249d1dadf3b51ee86def46eba16f0c7d0c",
+  "model": "qwen3-coder:accuracy128K"
+}

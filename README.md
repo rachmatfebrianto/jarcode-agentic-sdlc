@@ -52,3 +52,7 @@ Use a fresh run directory and approve the displayed requirements and protected t
 - [Evidence inventory](experiments/README.md)
 - [Security](SECURITY.md)
 - [MIT license](LICENSE) for original project code. Third-party models and dependencies retain their own terms.
+
+## v2.0.1 live evidence
+
+[M06](experiments/v2.0.1/REPORT.md) records a completed CPU-only Linux run of the v2.0.1 baseline on Alder Lake. The controller reached human approval with 19/19 acceptance tests and the same candidate bytes as the recorded v2.0 run. See the [independent audit](experiments/v2.0.1/AUDIT.md) for the remaining application defects. Controller CI covers Linux and Windows. This live run covers Linux.

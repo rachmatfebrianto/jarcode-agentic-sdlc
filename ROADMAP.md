@@ -1,5 +1,9 @@
 # Roadmap
 
+## M06 (repository deliverables complete)
+
+The [v2.0.1 live run](experiments/v2.0.1/REPORT.md) reproduced the original v2.0 candidate byte for byte. Keep that [audited candidate](experiments/v2.0.1/AUDIT.md) as the starting point for v2.1.
+
 ## v2.1 (planned)
 
 Independent QA, human-approved tests, foreign-key and concurrency regressions, repair of the preserved candidate, live multi-iteration validation, and better timing and approval records.
