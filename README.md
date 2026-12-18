@@ -2,7 +2,7 @@
 
 A local, experimental software engineering workflow. Google ADK runs a coder and reviewer through LiteLLM and Ollama. A Python controller records the run and checks its evidence. Docker runs the acceptance tests.
 
-Follow the project on [Rachmat's engineering blog](https://rachmat.jarcode.workers.dev/). The Agentic AI Engineering series is still in draft. Its planned public URL is `https://rachmat.jarcode.workers.dev/articles/series/agentic-ai-engineering`.
+Follow the [Agentic AI Engineering series](https://rachmat.jarcode.workers.dev/articles/series/agentic-ai-engineering) on Rachmat's engineering blog.
 
 ## Reproduce a milestone
 
