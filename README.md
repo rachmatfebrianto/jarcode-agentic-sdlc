@@ -4,6 +4,36 @@ A local, experimental software engineering workflow. Google ADK runs a coder and
 
 Follow the [Agentic AI Engineering series](https://rachmat.jarcode.workers.dev/articles/series/agentic-ai-engineering) on Rachmat's engineering blog.
 
+## Quick start
+
+The current stable experimental baseline is [v2.0.1](https://github.com/rachmatfebrianto/jarcode-agentic-sdlc/releases/tag/v2.0.1). For a live run, use Linux with Python 3.11, Docker, and a local Ollama instance. Run as a non-root user with Docker access.
+
+```bash
+git clone https://github.com/rachmatfebrianto/jarcode-agentic-sdlc.git
+cd jarcode-agentic-sdlc
+git switch --detach v2.0.1
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+
+docker info
+docker image inspect python:3.11-slim || docker pull python:3.11-slim
+ollama show qwen3-coder:accuracy128K
+```
+
+If the Ollama profile is missing, obtain the base model with `ollama pull qwen3-coder:30b` and create the profile with `ollama create qwen3-coder:accuracy128K -f Modelfile.accuracy128K`. See [installation](docs/installation.md) for recording dependency versions and configuring the local endpoint.
+
+Read [the requirements](example/requirements.json) and [the acceptance tests](example/test_app.py), then run:
+
+```bash
+python -m lab --iterations 10 --agent-timeout 1800
+```
+
+Type `APPROVE` only after reviewing the inputs. If the run reaches `AWAITING_HUMAN_APPROVAL`, review the generated code and evidence before accepting it.
+
+All live v1.1 and v2.0 agentic SDLC experiments ran on `alder-lake` with 32 GB RAM and CPU-only inference. The standalone model benchmarks ran earlier on `cofee-lake` with 32 GB RAM and 8 GB VRAM. The demonstrated agentic workloads ran without a dedicated GPU. Performance depends on hardware and model configuration. The framework remains experimental.
+
 ## Reproduce a milestone
 
 | Ref | Experiment | Reproduction |
