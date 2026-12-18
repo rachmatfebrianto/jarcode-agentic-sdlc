@@ -1,22 +1,49 @@
-test_bad_review (test_controller.ControllerTests.test_bad_review) ... ok
-test_fence (test_controller.ControllerTests.test_fence) ... ok
-test_pass (test_controller.ControllerTests.test_pass) ... Iteration 1: AWAITING_HUMAN_APPROVAL
+test_candidate (test_controller.ControllerTests.test_candidate) ... ok
+test_missing_requirement (test_controller.ControllerTests.test_missing_requirement) ... ok
+test_path_rejection (test_controller.ControllerTests.test_path_rejection) ... ok
+test_repair (test_controller.ControllerTests.test_repair) ...   coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 1: REPAIR
+  coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 2: AWAITING_HUMAN_APPROVAL
 ok
-test_reviewer_veto (test_controller.ControllerTests.test_reviewer_veto) ... Iteration 1: REPAIR
-Iteration 2: LIMIT_REACHED
-ok
-test_stagnation (test_controller.ControllerTests.test_stagnation) ... Iteration 1: REPAIR
+test_review_veto (test_controller.ControllerTests.test_review_veto) ...   coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 1: REPAIR
+  coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
 Iteration 2: REPAIR
+  coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
 Iteration 3: NO_PROGRESS
 ok
-test_validation_veto (test_controller.ControllerTests.test_validation_veto) ... Iteration 1: REPAIR
-Iteration 2: LIMIT_REACHED
+test_success (test_controller.ControllerTests.test_success) ...   coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 1: AWAITING_HUMAN_APPROVAL
 ok
-test_command_and_success (test_docker.DockerTests.test_command_and_success) ... ok
-test_timeout_cleanup (test_docker.DockerTests.test_timeout_cleanup) ... ok
-test_zero_tests_rejected (test_docker.DockerTests.test_zero_tests_rejected) ... ok
+test_syntax (test_controller.ControllerTests.test_syntax) ... ok
+test_validation_veto (test_controller.ControllerTests.test_validation_veto) ...   coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 1: REPAIR
+  coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 2: REPAIR
+  coder: requesting model
+  docker: running protected acceptance tests
+  reviewer: requesting model
+Iteration 3: NO_PROGRESS
+ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.062s
+Ran 8 tests in 0.057s
 
 OK

@@ -1,13 +1,55 @@
 {
-  "project":"merge_intervals",
-  "language":"Python 3.11 standard library",
-  "deliverable":"solution.py",
-  "signature":"def merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:",
-  "requirements":[
-    {"id":"REQ-001","description":"Merge overlapping and touching intervals"},
-    {"id":"REQ-002","description":"Return sorted intervals; preserve input"},
-    {"id":"REQ-003","description":"Raise ValueError for any reversed interval"},
-    {"id":"REQ-004","description":"O(n log n) time and standard library only"}
+  "project": "Local service incident tracker",
+  "objective": "Build a usable Python 3.11+ command-line application for tracking infrastructure incidents in SQLite.",
+  "constraints": [
+    "Standard library only",
+    "No network access",
+    "No shell execution",
+    "Use parameterized SQL",
+    "Do not modify acceptance tests",
+    "All CLI output on success is one JSON object or array",
+    "Errors go to stderr with nonzero exit status"
   ],
-  "acceptance":"All protected tests pass; reviewer finds no high or critical defects; human approves final source."
+  "files": [
+    "app.py",
+    "incident_store.py"
+  ],
+  "requirements": [
+    {
+      "id": "R01",
+      "description": "CLI: python app.py --db PATH init creates persistent SQLite schema idempotently; returns JSON object."
+    },
+    {
+      "id": "R02",
+      "description": "add --title TITLE --service SERVICE --severity SEVERITY creates an OPEN incident and returns object with integer id, title, service, severity, status. Severity is LOW, MEDIUM, HIGH or CRITICAL. Reject blank titles/services and invalid severity."
+    },
+    {
+      "id": "R03",
+      "description": "list returns JSON array ordered by ascending id. Optional --status and --service filters combine using AND. Valid statuses OPEN, INVESTIGATING, RESOLVED. Reject invalid status filters."
+    },
+    {
+      "id": "R04",
+      "description": "show ID returns incident object; unknown id is an error."
+    },
+    {
+      "id": "R05",
+      "description": "transition ID STATUS changes status only OPEN to INVESTIGATING to RESOLVED; reject all other transitions and preserve state on failure. Return updated object."
+    },
+    {
+      "id": "R06",
+      "description": "note ID --text TEXT appends a nonblank note; return note object. history ID returns JSON array of event objects in chronological insertion order, each with kind and detail strings. Creation event kind CREATED detail OPEN; transition kind STATUS detail target status; note kind NOTE detail text. Unknown incident IDs are errors for note and history."
+    },
+    {
+      "id": "R07",
+      "description": "summary returns JSON object mapping every status OPEN, INVESTIGATING, RESOLVED to integer counts including zero."
+    },
+    {
+      "id": "R08",
+      "description": "All changes persist across CLI invocations. Incident creation and its event, and status update and its event, are atomic transactions. Foreign keys enforced. SQL injection input treated literally."
+    },
+    {
+      "id": "R09",
+      "description": "Separate CLI parsing in app.py from persistence/business logic in incident_store.py. Provide type hints, clear errors, context-managed database connections or explicit close, and a main guard. No import-time side effects."
+    }
+  ]
 }
