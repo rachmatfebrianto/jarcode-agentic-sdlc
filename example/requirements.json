@@ -1,0 +1,13 @@
+{
+  "project":"merge_intervals",
+  "language":"Python 3.11 standard library",
+  "deliverable":"solution.py",
+  "signature":"def merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:",
+  "requirements":[
+    {"id":"REQ-001","description":"Merge overlapping and touching intervals"},
+    {"id":"REQ-002","description":"Return sorted intervals; preserve input"},
+    {"id":"REQ-003","description":"Raise ValueError for any reversed interval"},
+    {"id":"REQ-004","description":"O(n log n) time and standard library only"}
+  ],
+  "acceptance":"All protected tests pass; reviewer finds no high or critical defects; human approves final source."
+}

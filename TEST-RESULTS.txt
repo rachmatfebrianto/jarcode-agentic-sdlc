@@ -1,0 +1,22 @@
+test_bad_review (test_controller.ControllerTests.test_bad_review) ... ok
+test_fence (test_controller.ControllerTests.test_fence) ... ok
+test_pass (test_controller.ControllerTests.test_pass) ... Iteration 1: AWAITING_HUMAN_APPROVAL
+ok
+test_reviewer_veto (test_controller.ControllerTests.test_reviewer_veto) ... Iteration 1: REPAIR
+Iteration 2: LIMIT_REACHED
+ok
+test_stagnation (test_controller.ControllerTests.test_stagnation) ... Iteration 1: REPAIR
+Iteration 2: REPAIR
+Iteration 3: NO_PROGRESS
+ok
+test_validation_veto (test_controller.ControllerTests.test_validation_veto) ... Iteration 1: REPAIR
+Iteration 2: LIMIT_REACHED
+ok
+test_command_and_success (test_docker.DockerTests.test_command_and_success) ... ok
+test_timeout_cleanup (test_docker.DockerTests.test_timeout_cleanup) ... ok
+test_zero_tests_rejected (test_docker.DockerTests.test_zero_tests_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.062s
+
+OK
