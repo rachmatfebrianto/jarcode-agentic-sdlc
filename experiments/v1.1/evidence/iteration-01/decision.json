@@ -1,0 +1,6 @@
+{
+  "status": "AWAITING_HUMAN_APPROVAL",
+  "source_sha256": "8720a33725b83cdf2b0817c95bb41a465b407bec8443bf3dc09c9cc458d5c427",
+  "requirements_sha256": "8745e3f6db0ebc099aedc6ee5c2e552826e75763d2b5b4e3b2f001eac8832651",
+  "tests_sha256": "52a93099ad4c1eaaed829d1e537719cc5a885f5bbc1b5ad3582b1bac57d3c43b"
+}

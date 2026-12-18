@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "output": "test_empty (test_solution.Acceptance.test_empty) ... ok\ntest_invalid (test_solution.Acceptance.test_invalid) ... ok\ntest_negative (test_solution.Acceptance.test_negative) ... ok\ntest_nested (test_solution.Acceptance.test_nested) ... ok\ntest_overlap (test_solution.Acceptance.test_overlap) ... ok\ntest_points (test_solution.Acceptance.test_points) ... ok\ntest_preserve (test_solution.Acceptance.test_preserve) ... ok\ntest_single (test_solution.Acceptance.test_single) ... ok\ntest_sort (test_solution.Acceptance.test_sort) ... ok\ntest_touch (test_solution.Acceptance.test_touch) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.000s\n\nOK\n"
+}
