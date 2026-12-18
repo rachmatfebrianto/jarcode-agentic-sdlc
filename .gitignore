@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 runs/
 installed-versions.txt
+
+.env
+.env.*
+*.sqlite*
+*.db
+/release-review/
+/jarcode-agentic-sdlc_v*.zip

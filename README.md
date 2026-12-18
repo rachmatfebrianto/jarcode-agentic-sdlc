@@ -66,3 +66,10 @@ Each run contains immutable snapshots of requirements and tests, `history.sqlite
 ## Safety and limitations
 
 Docker uses no network, read-only root/source/tests, dropped capabilities, non-root UID, no-new-privileges, CPU/RAM/process limits and a writable temporary filesystem. The controller rejects unexpected test counts, skipped tests and zero tests. This is a defense-in-depth development sandbox, not an adversarial security boundary: untrusted code can still attempt to game test outputs, and Docker shares the host kernel. Do not expose secrets, Docker socket or broad host mounts. Review all generated code. Tests cover core behavior but do not prove transactional atomicity under faults, all concurrency behavior, or absence of security defects. Reviewer evidence remains a model judgment. The included test fixture is specific to this incident application (two fixed filenames and test class); arbitrary projects require adapting the contract. No live Docker or ADK/Ollama execution has been performed in the build environment. Local controller tests use simulated agent/validator responses. No GUI or web server is included; CLI is the chosen medium-difficulty scope.
+
+## Milestone records
+
+- [v1.1 experiment](experiments/v1.1/REPORT.md)
+- [v2.0 experiment and evidence](experiments/v2.0/REPORT.md)
+- [Engineering blog](https://rachmat.jarcode.workers.dev/)
+- [License proposal](LICENSE-PROPOSAL.md)
