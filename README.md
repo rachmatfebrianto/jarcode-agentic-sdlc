@@ -21,4 +21,4 @@ Use a fresh run directory and approve the displayed requirements and protected t
 - [Experiment methodology](docs/experiment-methodology.md)
 - [Evidence inventory](experiments/README.md)
 - [Security](SECURITY.md)
-- [License proposal](LICENSE-PROPOSAL.md)
+- [MIT license](LICENSE) for original project code. Third-party models and dependencies retain their own terms.
