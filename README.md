@@ -32,7 +32,7 @@ python -m lab --iterations 10 --agent-timeout 1800
 
 Type `APPROVE` only after reviewing the inputs. If the run reaches `AWAITING_HUMAN_APPROVAL`, review the generated code and evidence before accepting it.
 
-All live v1.1 and v2.0 agentic SDLC experiments ran on `alder-lake` with 32 GB RAM and CPU-only inference. The standalone model benchmarks ran earlier on `cofee-lake` with 32 GB RAM and 8 GB VRAM. The demonstrated agentic workloads ran without a dedicated GPU. Performance depends on hardware and model configuration. The framework remains experimental.
+All live v1.1 and v2.0 agentic SDLC experiments ran on `alder-lake` with 32 GB RAM and CPU-only inference. The standalone model benchmarks ran earlier on `coffee-lake` with 32 GB RAM and 8 GB VRAM. The demonstrated agentic workloads ran without a dedicated GPU. Performance depends on hardware and model configuration. The framework remains experimental.
 
 ## Reproduce a milestone
 
